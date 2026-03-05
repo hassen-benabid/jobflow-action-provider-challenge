@@ -7,7 +7,7 @@ declare module "expo-router" {
   export * from 'expo-router/build';
 
   // prettier-ignore
-  type StaticRoutes = `/` | `/apply` | `/user-demo` | `/_layout`;
+  type StaticRoutes = `/` | `/apply` | `/user-demo` | `/_layout` | `/cv-wizard`;
   // prettier-ignore
   type DynamicRoutes<T extends string> = never;
   // prettier-ignore

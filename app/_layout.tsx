@@ -15,6 +15,10 @@ export default function RootLayout() {
           <Stack.Screen name="index" options={{ title: "Home" }} />
           <Stack.Screen name="apply" options={{ title: "Apply to Job" }} />
           <Stack.Screen name="user-demo" options={{ title: "User Demo" }} />
+          <Stack.Screen
+            name="cv-wizard"
+            options={{ title: "CV Wizard", headerBackTitle: "Back" }}
+          />
         </Stack>
         <Toast />
       </JobActionsProvider>

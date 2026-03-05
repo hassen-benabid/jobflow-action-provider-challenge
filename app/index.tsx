@@ -17,6 +17,12 @@ export default function HomePage() {
         </TouchableOpacity>
       </Link>
 
+      <Link href="/cv-wizard" asChild>
+        <TouchableOpacity style={styles.primaryButtonAlt}>
+          <Text style={styles.buttonText}>Open CV Wizard</Text>
+        </TouchableOpacity>
+      </Link>
+
       <Link href="/user-demo" asChild>
         <TouchableOpacity style={styles.secondaryButton}>
           <Text style={styles.secondaryButtonText}>User Data Demo</Text>
@@ -41,6 +47,7 @@ export default function HomePage() {
         <Text style={styles.infoText}>
           • Parental consent for underage users
         </Text>
+        <Text style={styles.infoText}>• CV wizard with dynamic steps</Text>
       </View>
     </View>
   );
@@ -68,6 +75,14 @@ const styles = StyleSheet.create({
   },
   primaryButton: {
     backgroundColor: "#007AFF",
+    paddingVertical: 16,
+    paddingHorizontal: 24,
+    borderRadius: 8,
+    alignItems: "center",
+    marginBottom: 12,
+  },
+  primaryButtonAlt: {
+    backgroundColor: "#0EA5E9",
     paddingVertical: 16,
     paddingHorizontal: 24,
     borderRadius: 8,
